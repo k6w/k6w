@@ -24,8 +24,14 @@
 - [ro-dexify-api](https://github.com/k6w/ro-dexify-api) · romanian dictionary aggregator api with eight providers
 - [url-compiler](https://github.com/k6w/url-compiler) · stateless url shortener — every link carries its whole destination, no database
 - [mlx-ai-app](https://github.com/k6w/mlx-ai-app) · native macos menu-bar controller for local mlx language models
+- [margin](https://github.com/k6w/margin) · private, offline-first markdown studio with an editorial reading experience
+- [lucid](https://github.com/k6w/lucid) · deblur photos in the browser — wiener, richardson-lucy and tikhonov deconvolution
+- [duo-lid](https://github.com/k6w/duo-lid) · native macos lid animations for macbook, built with swiftui, screencapturekit & metal
 
 ### developer tools
+- [baton](https://github.com/k6w/baton) · one terminal for all your coding agents — claude code, codex, opencode and more, working as a team
+- [wayterm](https://github.com/k6w/wayterm) · open-source terminal with ssh, sftp, git and a database client in one window, built with tauri & rust
+- [ssh-mcp-server](https://github.com/k6w/ssh-mcp-server) · mcp server giving ai agents ssh access — 32 tools for commands, files, services & docker
 - [claude-manager](https://github.com/k6w/claude-manager) · cli for managing multiple claude code accounts with oauth & usage tracking
 - [trace](https://github.com/k6w/trace) · soft-brutalist har file viewer — drop in a .har, read your network as a timeline
 - [apple-hig-scraper](https://github.com/k6w/apple-hig-scraper) · high-performance documentation scraper for apple human interface guidelines
@@ -55,7 +61,7 @@
 ## stack
 
 **frameworks**  
-![next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![react](https://img.shields.io/badge/react-61DAFB?style=flat&logo=react&logoColor=black) ![tailwindcss](https://img.shields.io/badge/tailwindcss-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![electron](https://img.shields.io/badge/electron-47848F?style=flat&logo=electron&logoColor=white) ![swiftui](https://img.shields.io/badge/swiftui-F05138?style=flat&logo=swift&logoColor=white) ![ratatui](https://img.shields.io/badge/ratatui-000000?style=flat&logo=ratatui&logoColor=white)
+![next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![react](https://img.shields.io/badge/react-61DAFB?style=flat&logo=react&logoColor=black) ![tailwindcss](https://img.shields.io/badge/tailwindcss-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![electron](https://img.shields.io/badge/electron-47848F?style=flat&logo=electron&logoColor=white) ![tauri](https://img.shields.io/badge/tauri-24C8DB?style=flat&logo=tauri&logoColor=white) ![swiftui](https://img.shields.io/badge/swiftui-F05138?style=flat&logo=swift&logoColor=white) ![ratatui](https://img.shields.io/badge/ratatui-000000?style=flat&logo=ratatui&logoColor=white)
 
 **languages**  
 ![typescript](https://img.shields.io/badge/typescript-3178C6?style=flat&logo=typescript&logoColor=white) ![javascript](https://img.shields.io/badge/javascript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![python](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white) ![rust](https://img.shields.io/badge/rust-000000?style=flat&logo=rust&logoColor=white) ![swift](https://img.shields.io/badge/swift-F05138?style=flat&logo=swift&logoColor=white) ![c++](https://img.shields.io/badge/c%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![lua](https://img.shields.io/badge/lua-2C2D72?style=flat&logo=lua&logoColor=white)
