@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:mewing@duck.com"><kbd>&nbsp;email&nbsp;</kbd></a>&nbsp;
+  <a href="mailto:notdrwn@riseup.net"><kbd>&nbsp;email&nbsp;</kbd></a>&nbsp;
   <a href="https://discord.com/users/551320403826704385"><kbd>&nbsp;discord&nbsp;</kbd></a>&nbsp;
   <a href="https://github.com/selective-org"><kbd>&nbsp;selective&nbsp;</kbd></a>
 </p>
