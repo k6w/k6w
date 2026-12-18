@@ -6,19 +6,21 @@
 
 <p align="center">
   building agent systems and developer tools.<br>
-  also native apps, terminals and the odd game.<br>
-  i run <a href="https://github.com/selective-org">selective</a>, an independent software label with 1,500+ licenses sold.
+  also native apps, terminals and the odd game.
 </p>
 
 <p align="center">
-  <b>open to freelance work</b> · <a href="mailto:mewing@duck.com">email</a> · <a href="https://discord.com/users/551320403826704385">discord</a>
+  <a href="mailto:mewing@duck.com"><kbd>&nbsp;email&nbsp;</kbd></a>&nbsp;
+  <a href="https://discord.com/users/551320403826704385"><kbd>&nbsp;discord&nbsp;</kbd></a>&nbsp;
+  <a href="https://github.com/selective-org"><kbd>&nbsp;selective&nbsp;</kbd></a>
 </p>
 
----
+> [!TIP]
+> **open to freelance work.** agent systems, developer tools, native apps. i run [selective](https://github.com/selective-org), an independent software label with 1,500+ licenses sold.
 
 ## now
 
-**[baton](https://github.com/k6w/baton)** · run your coding agents as one team, from one terminal.
+<h3><a href="https://github.com/k6w/baton">baton</a> · run your coding agents as one team, from one terminal</h3>
 
 claude code, codex, opencode and gemini plan, build and review together. each agent works in its own git worktree, every change is tested and then reviewed by an agent from a different vendor, and only then is it merged into your branch. free, mit licensed, no server.
 
@@ -31,19 +33,72 @@ baton demo                # a simulated team, no tokens spent
   <img src="https://raw.githubusercontent.com/k6w/baton/main/docs/assets/demo.gif" alt="a baton run: a lead agent splits a task, four workers from different vendors build it, and their changes are reviewed and merged" width="100%" />
 </a>
 
+<details>
+<summary>how a run works</summary>
+
+```mermaid
+flowchart LR
+  you([you]) --> lead[lead agent<br/>plans the work]
+  lead --> c[claude code]
+  lead --> x[codex]
+  lead --> g[gemini]
+  c --> t{tests pass?}
+  x --> t
+  g --> t
+  t --> r[review by an agent<br/>from another vendor]
+  r --> m([merged into<br/>your branch])
+```
+
+</details>
+
 ## featured
 
-- **[wayterm](https://github.com/k6w/wayterm)** · open-source terminal with ssh, sftp, git and a database client in one window. tauri and rust, for macos, windows and linux
-- **[lume](https://github.com/k6w/lume)** · native macos 26 clipboard manager built for liquid glass
-- **[ssh-mcp-server](https://github.com/k6w/ssh-mcp-server)** · mcp server that gives ai agents ssh access: 32 tools for commands, files, services and docker
-- **[veyra](https://github.com/k6w/veyra)** · a programming language written in rust
+<table>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/k6w/wayterm">wayterm</a></h3>
+      open-source terminal with ssh, sftp, git and a database client in one window. for macos, windows and linux.
+      <br><br>
+      <img src="https://img.shields.io/badge/tauri-0d0d0d?style=flat-square&logo=tauri&logoColor=white" alt="tauri" /> <img src="https://img.shields.io/badge/rust-0d0d0d?style=flat-square&logo=rust&logoColor=white" alt="rust" /> <img src="https://img.shields.io/badge/typescript-0d0d0d?style=flat-square&logo=typescript&logoColor=white" alt="typescript" />
+      <br><br>
+      <a href="https://github.com/k6w/wayterm"><img src="https://raw.githubusercontent.com/k6w/wayterm/master/.github/assets/screenshots/showcase.png" alt="wayterm with split panes, a git panel and a database client" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/k6w/lume">lume</a></h3>
+      native macos 26 clipboard manager built for liquid glass.
+      <br><br>
+      <img src="https://img.shields.io/badge/swift-0d0d0d?style=flat-square&logo=swift&logoColor=white" alt="swift" /> <img src="https://img.shields.io/badge/swiftui-0d0d0d?style=flat-square&logo=swift&logoColor=white" alt="swiftui" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/k6w/ssh-mcp-server">ssh-mcp-server</a></h3>
+      mcp server that gives ai agents ssh access: 32 tools for commands, files, services and docker.
+      <br><br>
+      <img src="https://img.shields.io/badge/typescript-0d0d0d?style=flat-square&logo=typescript&logoColor=white" alt="typescript" /> <img src="https://img.shields.io/badge/mcp-0d0d0d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="mcp" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/k6w/veyra">veyra</a></h3>
+      a programming language written in rust.
+      <br><br>
+      <img src="https://img.shields.io/badge/rust-0d0d0d?style=flat-square&logo=rust&logoColor=white" alt="rust" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/k6w/claude-manager">claude-manager</a></h3>
+      cli for managing multiple claude code accounts, with oauth and usage tracking.
+      <br><br>
+      <img src="https://img.shields.io/badge/typescript-0d0d0d?style=flat-square&logo=typescript&logoColor=white" alt="typescript" />
+    </td>
+  </tr>
+</table>
 
 ## everything else
 
 <details>
 <summary><b>agent and developer tools</b></summary>
 
-- [claude-manager](https://github.com/k6w/claude-manager) · cli for managing multiple claude code accounts, with oauth and usage tracking
 - [trace](https://github.com/k6w/trace) · har file viewer: drop in a .har, read your network as a timeline
 - [polytool](https://github.com/k6w/polytool) · one cli, 26 everyday utilities: images, video, audio, pdf, ocr, qr and more
 - [zed-blurred-macos](https://github.com/k6w/zed-blurred-macos) · 50 macos-inspired themes for the zed editor, from solid to fully translucent
@@ -101,8 +156,26 @@ baton demo                # a simulated team, no tokens spent
 
 ## stack
 
-typescript · rust · swift · python · lua · c++ · next.js · react · tauri · swiftui · node.js · bun · postgresql · sqlite · docker · cloudflare workers
+<p align="center">
+  <img src="https://img.shields.io/badge/typescript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript" height="28" />
+  <img src="https://img.shields.io/badge/rust-0d0d0d?style=for-the-badge&logo=rust&logoColor=white" alt="rust" height="28" />
+  <img src="https://img.shields.io/badge/swift-0d0d0d?style=for-the-badge&logo=swift&logoColor=white" alt="swift" height="28" />
+  <img src="https://img.shields.io/badge/python-0d0d0d?style=for-the-badge&logo=python&logoColor=white" alt="python" height="28" />
+  <img src="https://img.shields.io/badge/lua-0d0d0d?style=for-the-badge&logo=lua&logoColor=white" alt="lua" height="28" />
+  <img src="https://img.shields.io/badge/c%2B%2B-0d0d0d?style=for-the-badge&logo=cplusplus&logoColor=white" alt="c++" height="28" />
+  <img src="https://img.shields.io/badge/next.js-0d0d0d?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="next.js" height="28" />
+  <img src="https://img.shields.io/badge/react-0d0d0d?style=for-the-badge&logo=react&logoColor=white" alt="react" height="28" />
+  <br>
+  <img src="https://img.shields.io/badge/tauri-0d0d0d?style=for-the-badge&logo=tauri&logoColor=white" alt="tauri" height="28" />
+  <img src="https://img.shields.io/badge/swiftui-0d0d0d?style=for-the-badge&logo=swift&logoColor=white" alt="swiftui" height="28" />
+  <img src="https://img.shields.io/badge/node.js-0d0d0d?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="node.js" height="28" />
+  <img src="https://img.shields.io/badge/bun-0d0d0d?style=for-the-badge&logo=bun&logoColor=white" alt="bun" height="28" />
+  <img src="https://img.shields.io/badge/postgresql-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql" height="28" />
+  <img src="https://img.shields.io/badge/sqlite-0d0d0d?style=for-the-badge&logo=sqlite&logoColor=white" alt="sqlite" height="28" />
+  <img src="https://img.shields.io/badge/docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=white" alt="docker" height="28" />
+  <img src="https://img.shields.io/badge/cloudflare%20workers-0d0d0d?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="cloudflare workers" height="28" />
+</p>
 
-## contact
-
-[email](mailto:mewing@duck.com) · [discord](https://discord.com/users/551320403826704385) · [selective](https://github.com/selective-org)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/k6w/k6w/output/snake.svg#gh-dark-mode-only" alt="contribution graph snake animation" width="100%" />
+</p>
