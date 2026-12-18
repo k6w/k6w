@@ -2,10 +2,11 @@
   <img src="assets/banner.png" alt="selective banner" width="100%" />
 </p>
 
-<h3 align="center">drwn · building agent systems and developer tools</h3>
+<h1 align="center">drwn</h1>
 
 <p align="center">
-  i make tools for coding agents, native apps, terminals and the odd game.<br>
+  building agent systems and developer tools.<br>
+  also native apps, terminals and the odd game.<br>
   i run <a href="https://github.com/selective-org">selective</a>, an independent software label with 1,500+ licenses sold.
 </p>
 
